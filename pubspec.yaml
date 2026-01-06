@@ -1,0 +1,62 @@
+name: my_apps_fonts
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_fonts: ^6.1.0
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  fonts:
+    - family: Preahvihear
+      fonts:
+        - asset: assets/fonts/Preahvihear-Regular.ttf
+
+    - family: Battambang
+      fonts:
+        - asset: assets/fonts/KhmerOSBattambang-Regular.ttf
+
+    - family: Siemreap
+      fonts:
+        - asset: assets/fonts/KhmerOSSiemreap-Regular.ttf
+
+    - family: Muol
+      fonts:
+        - asset: assets/fonts/KhmerOSMuol-Regular.ttf
+
+    - family: Content
+      fonts:
+        - asset: assets/fonts/KhmerOSContent-Regular.ttf
+
+    - family: Bokor
+      fonts:
+        - asset: assets/fonts/Bokor-Regular.ttf
+
+    - family: Dangrek
+      fonts:
+        - asset: assets/fonts/Dangrek-Regular.ttf
+
+    - family: Chenla
+      fonts:
+        - asset: assets/fonts/Chenla-Regular.ttf
+
+    - family: Bayon
+      fonts:
+        - asset: assets/fonts/Bayon-Regular.ttf
+
+    - family: Freehand
+      fonts:
+        - asset: assets/fonts/Freehand-Regular.ttf
